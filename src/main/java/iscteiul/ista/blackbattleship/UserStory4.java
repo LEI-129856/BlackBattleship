@@ -92,6 +92,8 @@ public class UserStory4 {
      * @return o texto da mensagem (ex.: "Attack your opponent!")
      */
     public String mensagemDeAtaque() {
-        return wait.until(ExpectedConditions.visibilityOf(mensagemAtaque)).getText().trim();
+        // a mensagem pisca, por isso espera-se que exista e lê-se o texto mesmo escondido
+        wait.until(ExpectedConditions.presenceOfElementLocated(By.cssSelector("app-battleship .opponent .attack-text")));
+        return mensagemAtaque.getAttribute("textContent").trim();
     }
 }
