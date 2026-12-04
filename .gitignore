@@ -32,6 +32,9 @@ build/
 !**/src/main/**/build/
 !**/src/test/**/build/
 
+### Allure (instalação descarregada pelo allure-maven) ###
+.allure/
+
 ### VS Code ###
 .vscode/
 
