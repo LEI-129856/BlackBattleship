@@ -3,12 +3,21 @@ package iscteiul.ista.blackbattleship;
 import com.codeborne.selenide.SelenideElement;
 
 import static com.codeborne.selenide.Selenide.$;
-import static com.codeborne.selenide.Selenide.$x;
 
 // page_url = https://www.jetbrains.com/
 public class MainPage {
-    public SelenideElement seeDeveloperToolsButton = $x("//*[@data-test-marker='Developer Tools']");
-    public SelenideElement findYourToolsButton = $x("//*[@data-test='suggestion-action']");
-    public SelenideElement toolsMenu = $x("//div[@data-test='main-menu-item' and @data-test-marker = 'Developer Tools']");
+    // Botão "Accept All" do banner de cookies
+    public SelenideElement acceptCookiesButton = $("button.ch2-allow-all-btn");
+
+    // Menu "Products" (substituiu o antigo "Developer Tools")
+    public SelenideElement productsMenu =
+            $("[data-test='main-menu-item'][data-test-marker='Products'] [data-test='main-menu-item-action']");
+    public SelenideElement productsSubmenu =
+            $("[data-test='main-menu-item'][data-test-marker='Products'] [data-test='main-submenu']");
+    public SelenideElement findYourToolsButton =
+            $("[data-test='main-menu-item'][data-test-marker='Products'] [data-test='suggestion-link']");
+
+    // Pesquisa
     public SelenideElement searchButton = $("[data-test='site-header-search-action']");
+    public SelenideElement searchInput = $("input[placeholder*='advanced search']");
 }

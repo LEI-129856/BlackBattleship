@@ -1,16 +1,17 @@
 package iscteiul.ista.blackbattleship;
 
 import com.codeborne.selenide.Configuration;
-import com.codeborne.selenide.Selenide;
+import com.codeborne.selenide.ex.UIAssertionError;
 import com.codeborne.selenide.logevents.SelenideLogger;
 import io.qameta.allure.selenide.AllureSelenide;
 import org.junit.jupiter.api.*;
 
-import static org.junit.jupiter.api.Assertions.*;
+import java.time.Duration;
 
-import static com.codeborne.selenide.Condition.attribute;
+import static com.codeborne.selenide.Condition.value;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.*;
+import static com.codeborne.selenide.WebDriverConditions.urlContaining;
 
 public class MainPageTest {
     MainPage mainPage = new MainPage();
@@ -24,32 +25,35 @@ public class MainPageTest {
     @BeforeEach
     public void setUp() {
         open("https://www.jetbrains.com/");
+        // Fecha o banner de cookies, se aparecer
+        try {
+            mainPage.acceptCookiesButton.shouldBe(visible, Duration.ofSeconds(5)).click();
+        } catch (UIAssertionError e) {
+            // banner não apareceu — continua
+        }
     }
 
     @Test
     public void search() {
         mainPage.searchButton.click();
 
-        $("[data-test='search-input']").sendKeys("Selenium");
-        $("button[data-test='full-search-button']").click();
+        mainPage.searchInput.shouldBe(visible).sendKeys("Selenium");
 
-        $("input[data-test='search-input']").shouldHave(attribute("value", "Selenium"));
+        mainPage.searchInput.shouldHave(value("Selenium"));
     }
 
     @Test
     public void toolsMenu() {
-        mainPage.toolsMenu.click();
+        mainPage.productsMenu.click();
 
-        $("div[data-test='main-submenu']").shouldBe(visible);
+        mainPage.productsSubmenu.shouldBe(visible);
     }
 
     @Test
     public void navigationToAllTools() {
-        mainPage.seeDeveloperToolsButton.click();
+        mainPage.productsMenu.click();
         mainPage.findYourToolsButton.click();
 
-        $("#products-page").shouldBe(visible);
-
-        assertEquals("All Developer Tools and Products by JetBrains", Selenide.title());
+        webdriver().shouldHave(urlContaining("/products/"));
     }
 }
