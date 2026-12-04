@@ -9,7 +9,7 @@
 | Guilherme Aleixo | 129854 | LEI-129854 |
 | Bruno | 129856 | LEI-129856 |
 |  | 129881 |  |
-|  |  | razoes24 |
+| Pedro Afonso Razões Silva | 131834 | LEI-131834 |
 
 ## Aplicação em teste
 https://papergames.io/en/battleship
