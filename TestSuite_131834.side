@@ -1,0 +1,299 @@
+{
+  "id": "7c1e2f4a-3b5d-4e6f-8a9b-131834000000",
+  "version": "2.0",
+  "name": "TestSuite_131834",
+  "url": "https://papergames.io",
+  "tests": [{
+    "id": "7c1e2f4a-3b5d-4e6f-8a9b-131834000013",
+    "name": "UserStoryTest13",
+    "commands": [{
+      "id": "a1300001-0000-4000-8000-000000000001",
+      "comment": "Abri o formulário para criar um torneio de batalha naval",
+      "command": "open",
+      "target": "/en/t/create-tournament?game=Battleships",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000002",
+      "comment": "Inicialização da dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1400x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000003",
+      "comment": "Recusei o aviso de consentimento",
+      "command": "click",
+      "target": "css=button.fc-cta-do-not-consent",
+      "targets": [
+        ["css=button.fc-cta-do-not-consent", "css:finder"],
+        ["xpath=//button[contains(@class,'fc-cta-do-not-consent')]", "xpath:attributes"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000004",
+      "comment": "Confirmei que o botão Create and share está desativado sem nome",
+      "command": "assertElementPresent",
+      "target": "css=button.tf__cta-btn:disabled",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000005",
+      "comment": "Cliquei no campo do nome do torneio",
+      "command": "click",
+      "target": "id=tf-name",
+      "targets": [
+        ["id=tf-name", "id"],
+        ["css=#tf-name", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000006",
+      "comment": "Escrevi o nome do torneio",
+      "command": "type",
+      "target": "id=tf-name",
+      "targets": [
+        ["id=tf-name", "id"],
+        ["css=#tf-name", "css:finder"]
+      ],
+      "value": "Torneio BlackBattleship"
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000007",
+      "comment": "Confirmei o nome escrito",
+      "command": "assertValue",
+      "target": "id=tf-name",
+      "targets": [],
+      "value": "Torneio BlackBattleship"
+    }, {
+      "id": "a1300001-0000-4000-8000-000000000008",
+      "comment": "Esperei que o botão Create and share ficasse ativo",
+      "command": "waitForElementPresent",
+      "target": "css=button.tf__cta-btn:enabled",
+      "targets": [],
+      "value": "15000"
+    }]
+  }, {
+    "id": "7c1e2f4a-3b5d-4e6f-8a9b-131834000014",
+    "name": "UserStoryTest14",
+    "commands": [{
+      "id": "a1400001-0000-4000-8000-000000000001",
+      "comment": "Abri a página da batalha naval",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1400001-0000-4000-8000-000000000002",
+      "comment": "Inicialização da dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1400x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1400001-0000-4000-8000-000000000003",
+      "comment": "Recusei o aviso de consentimento",
+      "command": "click",
+      "target": "css=button.fc-cta-do-not-consent",
+      "targets": [
+        ["css=button.fc-cta-do-not-consent", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1400001-0000-4000-8000-000000000004",
+      "comment": "Esperei que o leaderboard diário carregasse",
+      "command": "waitForElementPresent",
+      "target": "css=app-tournament-leaderboard tr",
+      "targets": [],
+      "value": "15000"
+    }, {
+      "id": "a1400001-0000-4000-8000-000000000005",
+      "comment": "Consultei os jogadores do leaderboard diário",
+      "command": "assertElementPresent",
+      "target": "css=app-tournament-leaderboard tr",
+      "targets": [
+        ["css=app-tournament-leaderboard tr", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1400001-0000-4000-8000-000000000006",
+      "comment": "Consultei o tempo que falta para o leaderboard acabar",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[contains(text(),'Daily leaderboard, ends in')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1400001-0000-4000-8000-000000000007",
+      "comment": "Esperei uns segundos para ver o contador avançar",
+      "command": "pause",
+      "target": "2000",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "7c1e2f4a-3b5d-4e6f-8a9b-131834000015",
+    "name": "UserStoryTest15",
+    "commands": [{
+      "id": "a1500001-0000-4000-8000-000000000001",
+      "comment": "Abri a página da batalha naval",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1500001-0000-4000-8000-000000000002",
+      "comment": "Inicialização da dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1400x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1500001-0000-4000-8000-000000000003",
+      "comment": "Recusei o aviso de consentimento",
+      "command": "click",
+      "target": "css=button.fc-cta-do-not-consent",
+      "targets": [
+        ["css=button.fc-cta-do-not-consent", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1500001-0000-4000-8000-000000000004",
+      "comment": "Esperei que o ranking dos últimos 30 dias carregasse",
+      "command": "waitForElementPresent",
+      "target": "xpath=//app-ranka-leaderboard//tr[td]",
+      "targets": [],
+      "value": "15000"
+    }, {
+      "id": "a1500001-0000-4000-8000-000000000005",
+      "comment": "Consultei o título do ranking geral",
+      "command": "assertElementPresent",
+      "target": "xpath=//*[contains(@class,'area-ranka')][contains(.,'General ranking since 30 days')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1500001-0000-4000-8000-000000000006",
+      "comment": "Consultei a coluna das pontuações",
+      "command": "assertText",
+      "target": "css=app-ranka-leaderboard th:last-child",
+      "targets": [
+        ["css=app-ranka-leaderboard th:last-child", "css:finder"]
+      ],
+      "value": "Score"
+    }]
+  }, {
+    "id": "7c1e2f4a-3b5d-4e6f-8a9b-131834000016",
+    "name": "UserStoryTest16",
+    "commands": [{
+      "id": "a1600001-0000-4000-8000-000000000001",
+      "comment": "Abri a página da batalha naval em inglês",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000002",
+      "comment": "Inicialização da dimensão da janela",
+      "command": "setWindowSize",
+      "target": "1400x900",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000003",
+      "comment": "Recusei o aviso de consentimento",
+      "command": "click",
+      "target": "css=button.fc-cta-do-not-consent",
+      "targets": [
+        ["css=button.fc-cta-do-not-consent", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000004",
+      "comment": "Cliquei no botão das definições",
+      "command": "click",
+      "target": "xpath=//button[normalize-space()='Login']/ancestor::*[.//button[contains(@class,'mat-mdc-icon-button')]][1]//button[contains(@class,'mat-mdc-icon-button')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000005",
+      "comment": "Abri o menu do idioma",
+      "command": "click",
+      "target": "css=app-settings-dialog button[aria-haspopup='menu']",
+      "targets": [
+        ["css=app-settings-dialog button[aria-haspopup='menu']", "css:finder"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000006",
+      "comment": "Escolhi Português do Brasil",
+      "command": "click",
+      "target": "xpath=//button[@role='menuitem'][contains(.,'Português do Brasil')]",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000007",
+      "comment": "Guardei se o endereço passou para /pt-br/",
+      "command": "executeScript",
+      "target": "return window.location.pathname.indexOf('/pt-br/') === 0",
+      "targets": [],
+      "value": "emPortugues"
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000008",
+      "comment": "Confirmei que o site mudou para português",
+      "command": "assert",
+      "target": "emPortugues",
+      "targets": [],
+      "value": "true"
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000009",
+      "comment": "Voltei à página em inglês",
+      "command": "open",
+      "target": "/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000010",
+      "comment": "Cliquei no botão Login",
+      "command": "click",
+      "target": "xpath=//button[normalize-space()='Login']",
+      "targets": [
+        ["xpath=//button[normalize-space()='Login']", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000011",
+      "comment": "Consultei o campo do email",
+      "command": "assertElementPresent",
+      "target": "css=app-sign-up-dialog input[type='email']",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000012",
+      "comment": "Consultei o campo da password",
+      "command": "assertElementPresent",
+      "target": "css=app-sign-up-dialog input[type='password']",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a1600001-0000-4000-8000-000000000013",
+      "comment": "Confirmei que o login vazio não se pode submeter",
+      "command": "assertElementPresent",
+      "target": "css=app-sign-up-dialog button[type='submit']:disabled",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "7c1e2f4a-3b5d-4e6f-8a9b-131834000100",
+    "name": "TestSuite_131834",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": [
+      "7c1e2f4a-3b5d-4e6f-8a9b-131834000013",
+      "7c1e2f4a-3b5d-4e6f-8a9b-131834000014",
+      "7c1e2f4a-3b5d-4e6f-8a9b-131834000015",
+      "7c1e2f4a-3b5d-4e6f-8a9b-131834000016"
+    ]
+  }],
+  "urls": ["https://papergames.io/"],
+  "plugins": []
+}

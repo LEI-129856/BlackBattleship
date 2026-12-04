@@ -1,0 +1,248 @@
+{
+  "id": "5fc7d04e-b131-4c63-b2e9-78273e3730c7",
+  "version": "2.0",
+  "name": "TestSuite_129881",
+  "url": "https://papergames.io/en/battleship",
+  "tests": [{
+    "id": "23e39931-8426-4f06-b66c-01f426d9c120",
+    "name": "UserStoryTest1",
+    "commands": [{
+      "id": "b3b25a63-11da-4ca3-8b9f-258778909fa4",
+      "comment": "Abri a página inicial do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f006ff5e-c7a4-4728-b4b5-d6e9ea2835dd",
+      "comment": "Ajustei o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "946x691",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "83075f24-ecde-4eca-8108-0c31b3c1de2f",
+      "comment": "Verifiquei a opção “Play with a friend”",
+      "command": "assertText",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": "Play with a friend"
+    }, {
+      "id": "42dc31fb-2327-42ec-87b4-d99a61f527d0",
+      "comment": "Verifiquei a opção “Play vs robot”",
+      "command": "assertText",
+      "target": "css=.w-100:nth-child(2) > .btn .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(2) > .btn .flex-grow-1", "css:finder"],
+        ["xpath=//app-juicy-button[2]/button/span[2]/span", "xpath:position"]
+      ],
+      "value": "Play vs robot"
+    }, {
+      "id": "4c38301f-00f9-4755-9c0e-ae2acbcfcc73",
+      "comment": "Verifiquei a opção “Create tournament”",
+      "command": "assertText",
+      "target": "css=.position-relative > .front",
+      "targets": [
+        ["css=.position-relative > .front", "css:finder"],
+        ["xpath=//a/span[2]", "xpath:position"]
+      ],
+      "value": "Create tournament"
+    }, {
+      "id": "ccc7c471-edac-4f4e-af02-e99128382db2",
+      "comment": "Verifiquei a opção “Play online with a random player”",
+      "command": "assertText",
+      "target": "css=.btn-secondary:nth-child(2)",
+      "targets": [
+        ["css=.btn-secondary:nth-child(2)", "css:finder"],
+        ["xpath=//app-juicy-button[4]/button/span[2]", "xpath:position"]
+      ],
+      "value": "Play online\\nwith a random player"
+    }]
+  }, {
+    "id": "6b3b0f94-b983-438b-85a5-dfe688ade834",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "acc11d80-b18f-45bc-ba35-29596c097d0b",
+      "comment": "Abri a página inicial do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0e9114d8-7b3c-46b2-ac4c-d288a729f500",
+      "comment": "Ajustei o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "946x959",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0a537977-350f-4734-9624-26bb8a68667d",
+      "comment": "Verifiquei a secção das regras do jogo",
+      "command": "assertText",
+      "target": "css=.cms-content > h2:nth-child(2)",
+      "targets": [
+        ["css=.cms-content > h2:nth-child(2)", "css:finder"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Rules of Battleship game online')]", "xpath:innerText"]
+      ],
+      "value": "Rules of Battleship game online"
+    }, {
+      "id": "3939df26-c6a4-4a5a-8859-a1192d0ea148",
+      "comment": "Verifiquei a secção de perguntas frequentes",
+      "command": "assertText",
+      "target": "css=.col-12 > h2",
+      "targets": [
+        ["css=.col-12 > h2", "css:finder"],
+        ["xpath=//section/div/div/div/h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Frequently asked questions')]", "xpath:innerText"]
+      ],
+      "value": "Frequently asked questions"
+    }, {
+      "id": "fee2d6b9-3651-4ea9-9c2f-12e9793dc1f3",
+      "comment": "Verifiquei a pergunta sobre o número de navios",
+      "command": "assertText",
+      "target": "css=h3:nth-child(5)",
+      "targets": [
+        ["css=h3:nth-child(5)", "css:finder"],
+        ["xpath=//section/div/div/div/h3[2]", "xpath:position"],
+        ["xpath=//h3[contains(.,'How many ships are in Battleship?')]", "xpath:innerText"]
+      ],
+      "value": "How many ships are in Battleship?"
+    }]
+  }, {
+    "id": "84bb9e5e-9d1d-4d3c-aab8-ef130d8db3af",
+    "name": "UserStoryTest11",
+    "commands": [{
+      "id": "4b480032-dd4d-4ebc-baf9-d5bff10a0329",
+      "comment": "Abri a página inicial do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "273d6337-b144-4656-b843-062f9c2110d3",
+      "comment": "Ajustei o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "946x959",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "cc06b409-5150-4614-9d1d-f66bfe7ae017",
+      "comment": "Cliquei em “Play with a friend”",
+      "command": "click",
+      "target": "css=.w-100:nth-child(1) .flex-grow-1",
+      "targets": [
+        ["css=.w-100:nth-child(1) .flex-grow-1", "css:finder"],
+        ["xpath=//span[2]/span", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "c564a0ce-5ef1-488d-937c-cfe7785b9e57",
+      "comment": "Escrevi o nickname",
+      "command": "type",
+      "target": "css=.input-xl",
+      "targets": [
+        ["css=.input-xl", "css:finder"],
+        ["xpath=//input[@type='text']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/section/div/div/div/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "Tester129881"
+    }, {
+      "id": "8a840ce7-497e-46a7-9ba7-9b416754432a",
+      "comment": "Confirmei o nickname",
+      "command": "click",
+      "target": "css=.p-3 > .btn",
+      "targets": [
+        ["css=.p-3 > .btn", "css:finder"],
+        ["xpath=//button[@type='submit']", "xpath:attributes"],
+        ["xpath=//mat-dialog-container[@id='mat-mdc-dialog-serverApp0']/div/div/app-guest-registration-dialog/form/app-dialog-layout/div/footer/button", "xpath:idRelative"],
+        ["xpath=//footer/button", "xpath:position"],
+        ["xpath=//button[contains(.,'Continue')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "464ac79a-3ef8-4e12-92e5-d8a7bbfc12d5",
+      "comment": "Verifiquei que o link de convite é apresentado",
+      "command": "assertElementPresent",
+      "target": "css=.copy-text > span",
+      "targets": [
+        ["css=.copy-text > span", "css:finder"],
+        ["xpath=//div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'https://papergames.io/en/r/Rd8XzrXFN/823')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "59d7ce3d-2d70-444b-8d17-73872902c18b",
+      "comment": "Verifiquei a mensagem “Share this link with a friend”",
+      "command": "assertText",
+      "target": "css=.display-6",
+      "targets": [
+        ["css=.display-6", "css:finder"],
+        ["xpath=//app-invite-friend/div", "xpath:position"]
+      ],
+      "value": "Share this link with a friend"
+    }]
+  }, {
+    "id": "7c8ee89a-6425-467e-b7b6-da63731d2305",
+    "name": "UserStoryTest12",
+    "commands": [{
+      "id": "3bc66df1-e04f-49b4-bfd8-a8a080425b2e",
+      "comment": "Abri a página inicial do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a3aa8489-77fb-4249-8ac0-33d0c6d7b479",
+      "comment": "Ajustei o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "946x959",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2696fe5b-85ff-4dc9-832a-3708faa568ee",
+      "comment": "Cliquei em “Play online with a random player”",
+      "command": "click",
+      "target": "css=.btn-secondary:nth-child(2)",
+      "targets": [
+        ["css=.btn-secondary:nth-child(2)", "css:finder"],
+        ["xpath=//app-juicy-button[4]/button/span[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "4e2fd14b-f81f-43cd-bd05-dcb018d71aef",
+      "comment": "Verifiquei que o tabuleiro do jogo é apresentado",
+      "command": "waitForElementPresent",
+      "target": "css=.ng-star-inserted:nth-child(3) > .undefined:nth-child(6) > .intersection",
+      "targets": [
+        ["css=.ng-star-inserted:nth-child(3) > .undefined:nth-child(6) > .intersection", "css:finder"]
+      ],
+      "value": "30000"
+    }, {
+      "id": "7cfd3e52-d697-49f7-bfc7-ead1057358ee",
+      "comment": "Verifiquei que foi encontrado um adversário",
+      "command": "assertElementPresent",
+      "target": "css=.text-end > .text-truncate",
+      "targets": [
+        ["css=.text-end > .text-truncate", "css:finder"],
+        ["xpath=//div[2]/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Lemmi / yoohyeon is a clown')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "42f93503-dcde-484d-be5c-25396aa61875",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": []
+  }],
+  "urls": ["https://papergames.io/en/battleship"],
+  "plugins": []
+}
