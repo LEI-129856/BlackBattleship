@@ -8,9 +8,10 @@ import org.junit.jupiter.api.*;
 
 import static org.junit.jupiter.api.Assertions.*;
 
-import static com.codeborne.selenide.Condition.attribute;
+import static com.codeborne.selenide.Condition.value;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.*;
+import static com.codeborne.selenide.WebDriverConditions.urlContaining;
 
 public class MainPageTest {
     MainPage mainPage = new MainPage();
@@ -18,37 +19,41 @@ public class MainPageTest {
     @BeforeAll
     public static void setUpAll() {
         Configuration.browserSize = "1280x800";
+        Configuration.timeout = 10000;
         SelenideLogger.addListener("allure", new AllureSelenide());
     }
 
     @BeforeEach
     public void setUp() {
         open("https://www.jetbrains.com/");
+        sleep(1500);
+        mainPage.closeCookiesBanner();
     }
 
     @Test
     public void search() {
         mainPage.searchButton.click();
 
-        $("[data-test='search-input']").sendKeys("Selenium");
-        $("button[data-test='full-search-button']").click();
+        mainPage.searchInput.shouldBe(visible).sendKeys("Selenium");
+        mainPage.searchInput.shouldHave(value("Selenium"));
 
-        $("input[data-test='search-input']").shouldHave(attribute("value", "Selenium"));
+        mainPage.searchInput.pressEnter();
+        webdriver().shouldHave(urlContaining("s=full"));
     }
 
     @Test
     public void toolsMenu() {
         mainPage.toolsMenu.click();
 
-        $("div[data-test='main-submenu']").shouldBe(visible);
+        mainPage.subMenu.shouldBe(visible);
     }
 
     @Test
     public void navigationToAllTools() {
-        mainPage.seeDeveloperToolsButton.click();
+        mainPage.toolsMenu.click();
         mainPage.findYourToolsButton.click();
 
-        $("#products-page").shouldBe(visible);
+        webdriver().shouldHave(urlContaining("/products/"));
 
         assertEquals("All Developer Tools and Products by JetBrains", Selenide.title());
     }
