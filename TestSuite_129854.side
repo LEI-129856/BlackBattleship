@@ -1,0 +1,493 @@
+{
+    "id":  "55e62671-43ce-4c48-9749-ceb99b18fb7b",
+    "version":  "2.0",
+    "name":  "TestSuite_129854",
+    "url":  "https://papergames.io",
+    "tests":  [
+                  {
+                      "id":  "dfb6a50a-d4ed-422f-acab-11c772448c80",
+                      "name":  "UserStoryTest3",
+                      "commands":  [
+                                       {
+                                           "id":  "ff30f536-8ccf-4acc-b273-17ddf88b72b4",
+                                           "comment":  "Abri a página do Battleship",
+                                           "command":  "open",
+                                           "target":  "/en/battleship",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "5198377d-8c03-4084-8890-b54ec2aba98e",
+                                           "comment":  "Inicialização da dimensão da janela",
+                                           "command":  "setWindowSize",
+                                           "target":  "1280x800",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "fa598a73-0e5d-469c-8f6c-1478caed2ed6",
+                                           "comment":  "Recusei os cookies",
+                                           "command":  "click",
+                                           "target":  "css=.fc-cta-do-not-consent",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "19abd5f4-d027-47a5-9823-5e5883a7ab3a",
+                                           "comment":  "Cliquei em Play vs robot",
+                                           "command":  "click",
+                                           "target":  "xpath=//main//button[contains(., \u0027Play vs robot\u0027)]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "ab36606b-6ed9-401f-80cd-99a9d53792ca",
+                                           "comment":  "Confirmei que aparece a janela Who are you?",
+                                           "command":  "waitForElementVisible",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "10000"
+                                       },
+                                       {
+                                           "id":  "04f681c7-9b5b-467c-9d7d-9e12821534ac",
+                                           "comment":  "Cliquei no campo do nickname",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "168cbb76-3e11-488a-b2e8-7229996fd850",
+                                           "comment":  "Escrevi o nickname",
+                                           "command":  "type",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Marinheiro4821"
+                                       },
+                                       {
+                                           "id":  "cd95df0b-5505-463f-b527-c14853d4139b",
+                                           "comment":  "Cliquei em Continue",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container button[type=\u0027submit\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "0dd3ee88-ce75-4d5e-8960-b33e68927c22",
+                                           "comment":  "Confirmei que o meu nickname aparece no jogo",
+                                           "command":  "assertText",
+                                           "target":  "css=app-room-players .text-truncate",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Marinheiro4821"
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "ae9aacd3-5fe0-4888-b184-16f0a131320b",
+                      "name":  "UserStoryTest4",
+                      "commands":  [
+                                       {
+                                           "id":  "6160b9c0-78c6-4f95-a660-57d3edf774a4",
+                                           "comment":  "Abri a página do Battleship",
+                                           "command":  "open",
+                                           "target":  "/en/battleship",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "dc4cbe5c-a2f8-4581-8331-e7bec297151d",
+                                           "comment":  "Inicialização da dimensão da janela",
+                                           "command":  "setWindowSize",
+                                           "target":  "1280x800",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "f0f3902f-4c62-4f51-9ac6-1f00473bf031",
+                                           "comment":  "Recusei os cookies",
+                                           "command":  "click",
+                                           "target":  "css=.fc-cta-do-not-consent",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "91dd153d-4cb9-4937-909b-db84def1d9ad",
+                                           "comment":  "Cliquei em Play vs robot",
+                                           "command":  "click",
+                                           "target":  "xpath=//main//button[contains(., \u0027Play vs robot\u0027)]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "6783aa3e-8c3d-46b2-abec-4651efd56284",
+                                           "comment":  "Cliquei no campo do nickname",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "5457007e-f6ec-4895-910e-0d4ebb076aa3",
+                                           "comment":  "Escrevi o nickname",
+                                           "command":  "type",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Marinheiro4821"
+                                       },
+                                       {
+                                           "id":  "ba99e6a0-be57-4b7d-84f9-6100a1e799b4",
+                                           "comment":  "Cliquei em Continue",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container button[type=\u0027submit\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "8a77e13b-fba7-43a8-9df1-8d55d9f957fe",
+                                           "comment":  "Esperei que o jogo abrisse",
+                                           "command":  "waitForElementPresent",
+                                           "target":  "css=app-battleship",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "15000"
+                                       },
+                                       {
+                                           "id":  "4ba8f132-384c-4dd4-b1c2-93c8910a28b6",
+                                           "comment":  "Confirmei o nome do robot adversário",
+                                           "command":  "assertElementPresent",
+                                           "target":  "xpath=(//app-room-players//*[contains(@class,\u0027text-truncate\u0027)])[2]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "19548dd3-4c83-403c-b4a7-fdd60edf66e3",
+                                           "comment":  "Confirmei a mensagem Attack your opponent!",
+                                           "command":  "assertText",
+                                           "target":  "css=app-battleship .opponent .attack-text",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Attack your opponent!"
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "2fd92e25-3eb7-41dd-8283-0a697fca9a3a",
+                      "name":  "UserStoryTest5",
+                      "commands":  [
+                                       {
+                                           "id":  "6160b9c0-78c6-4f95-a660-57d3edf774a4",
+                                           "comment":  "Abri a página do Battleship",
+                                           "command":  "open",
+                                           "target":  "/en/battleship",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "dc4cbe5c-a2f8-4581-8331-e7bec297151d",
+                                           "comment":  "Inicialização da dimensão da janela",
+                                           "command":  "setWindowSize",
+                                           "target":  "1280x800",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "f0f3902f-4c62-4f51-9ac6-1f00473bf031",
+                                           "comment":  "Recusei os cookies",
+                                           "command":  "click",
+                                           "target":  "css=.fc-cta-do-not-consent",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "91dd153d-4cb9-4937-909b-db84def1d9ad",
+                                           "comment":  "Cliquei em Play vs robot",
+                                           "command":  "click",
+                                           "target":  "xpath=//main//button[contains(., \u0027Play vs robot\u0027)]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "6783aa3e-8c3d-46b2-abec-4651efd56284",
+                                           "comment":  "Cliquei no campo do nickname",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "5457007e-f6ec-4895-910e-0d4ebb076aa3",
+                                           "comment":  "Escrevi o nickname",
+                                           "command":  "type",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Marinheiro4821"
+                                       },
+                                       {
+                                           "id":  "ba99e6a0-be57-4b7d-84f9-6100a1e799b4",
+                                           "comment":  "Cliquei em Continue",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container button[type=\u0027submit\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "4415a3b7-61b3-4dee-9fc0-af0b257b15ed",
+                                           "comment":  "Esperei que os tabuleiros aparecessem",
+                                           "command":  "waitForElementPresent",
+                                           "target":  "css=app-battleship table.table-board",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "15000"
+                                       },
+                                       {
+                                           "id":  "b29ad0fd-9291-4c04-b3e9-558955b0d7df",
+                                           "comment":  "Confirmei o título Your boats",
+                                           "command":  "assertText",
+                                           "target":  "css=app-battleship .current-player .header",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Your boats"
+                                       },
+                                       {
+                                           "id":  "75a76c88-85cb-47c0-9934-04186fcc51d4",
+                                           "comment":  "Confirmei a primeira casa do meu tabuleiro",
+                                           "command":  "assertElementPresent",
+                                           "target":  "css=app-battleship .current-player td.cell-0-0",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "7cbebba6-3118-4146-b715-7f422e117bec",
+                                           "comment":  "Confirmei a última casa do meu tabuleiro",
+                                           "command":  "assertElementPresent",
+                                           "target":  "css=app-battleship .current-player td.cell-9-9",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "1e03f444-b4c3-46d2-8a79-bc3b092c22ac",
+                                           "comment":  "Confirmei a última casa do tabuleiro do adversário",
+                                           "command":  "assertElementPresent",
+                                           "target":  "css=app-battleship .opponent td.cell-9-9",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       }
+                                   ]
+                  },
+                  {
+                      "id":  "07771571-a7a9-412e-9769-3f395d978800",
+                      "name":  "UserStoryTest6",
+                      "commands":  [
+                                       {
+                                           "id":  "6160b9c0-78c6-4f95-a660-57d3edf774a4",
+                                           "comment":  "Abri a página do Battleship",
+                                           "command":  "open",
+                                           "target":  "/en/battleship",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "dc4cbe5c-a2f8-4581-8331-e7bec297151d",
+                                           "comment":  "Inicialização da dimensão da janela",
+                                           "command":  "setWindowSize",
+                                           "target":  "1280x800",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "f0f3902f-4c62-4f51-9ac6-1f00473bf031",
+                                           "comment":  "Recusei os cookies",
+                                           "command":  "click",
+                                           "target":  "css=.fc-cta-do-not-consent",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "91dd153d-4cb9-4937-909b-db84def1d9ad",
+                                           "comment":  "Cliquei em Play vs robot",
+                                           "command":  "click",
+                                           "target":  "xpath=//main//button[contains(., \u0027Play vs robot\u0027)]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "6783aa3e-8c3d-46b2-abec-4651efd56284",
+                                           "comment":  "Cliquei no campo do nickname",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "5457007e-f6ec-4895-910e-0d4ebb076aa3",
+                                           "comment":  "Escrevi o nickname",
+                                           "command":  "type",
+                                           "target":  "css=mat-dialog-container input[formcontrolname=\u0027username\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "Marinheiro4821"
+                                       },
+                                       {
+                                           "id":  "ba99e6a0-be57-4b7d-84f9-6100a1e799b4",
+                                           "comment":  "Cliquei em Continue",
+                                           "command":  "click",
+                                           "target":  "css=mat-dialog-container button[type=\u0027submit\u0027]",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "38170473-c006-4c08-b3e1-2c569e2c4a1c",
+                                           "comment":  "Esperei pela minha vez de atacar",
+                                           "command":  "waitForElementPresent",
+                                           "target":  "css=app-battleship .opponent .attack-text",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  "15000"
+                                       },
+                                       {
+                                           "id":  "45a9a69a-869b-47c1-baa6-3751912e7c30",
+                                           "comment":  "Disparei na casa 5-5 do adversário",
+                                           "command":  "click",
+                                           "target":  "css=app-battleship .opponent td.cell-5-5",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "afb21beb-3ae0-4e75-976f-10747ec4a16a",
+                                           "comment":  "Esperei pelo resultado do tiro",
+                                           "command":  "pause",
+                                           "target":  "1500",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "4c464d13-2d2a-4010-81ad-b93064b93fd8",
+                                           "comment":  "Confirmei que a casa mostra fogo ou água",
+                                           "command":  "assertElementPresent",
+                                           "target":  "css=app-battleship .opponent td.cell-5-5 .hit, app-battleship .opponent td.cell-5-5 svg.no-hit",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "a651f839-bb14-4553-9262-5f5396c871b0",
+                                           "comment":  "Disparei na casa 3-7 do adversário",
+                                           "command":  "click",
+                                           "target":  "css=app-battleship .opponent td.cell-3-7",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       },
+                                       {
+                                           "id":  "0165ab21-0234-4150-b0b1-3bd9e994e736",
+                                           "comment":  "Esperei pelo resultado do tiro",
+                                           "command":  "pause",
+                                           "target":  "1500",
+                                           "targets":  [
+
+                                                       ],
+                                           "value":  ""
+                                       }
+                                   ]
+                  }
+              ],
+    "suites":  [
+                   {
+                       "id":  "4dcd9586-7578-43e3-95de-31dd5e613ca3",
+                       "name":  "Default Suite",
+                       "persistSession":  false,
+                       "parallel":  false,
+                       "timeout":  300,
+                       "tests":  [
+                                     "dfb6a50a-d4ed-422f-acab-11c772448c80",
+                                     "ae9aacd3-5fe0-4888-b184-16f0a131320b",
+                                     "2fd92e25-3eb7-41dd-8283-0a697fca9a3a",
+                                     "07771571-a7a9-412e-9769-3f395d978800"
+                                 ]
+                   }
+               ],
+    "urls":  [
+                 "https://papergames.io/"
+             ],
+    "plugins":  [
+
+                ]
+}
