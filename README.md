@@ -6,7 +6,7 @@
 ## Membros do grupo
 | Nome | Número | GitHub |
 |---|---|---|
-|  | 129854 |  |
+| Guilherme Aleixo | 129854 | LEI-129854 |
 | Bruno | 129856 | LEI-129856 |
 |  | 129881 |  |
 |  |  | razoes24 |
