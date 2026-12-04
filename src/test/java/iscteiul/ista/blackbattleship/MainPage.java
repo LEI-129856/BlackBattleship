@@ -10,7 +10,8 @@ public class MainPage {
     // o menu "Developer Tools" passou a chamar-se "Products"
     public SelenideElement toolsMenu = $x("//div[@data-test='main-menu-item' and @data-test-marker='Products']");
     public SelenideElement toolsSubmenu = toolsMenu.$("[data-test='main-submenu']");
-    public SelenideElement findYourToolsButton = toolsSubmenu.$("a[data-test='suggestion-action']");
+    // o botão "Find your tool" fica tapado por um link transparente, que é o que recebe o clique
+    public SelenideElement findYourToolsButton = toolsSubmenu.$("a[data-test='suggestion-link']");
 
     public SelenideElement searchButton = $("[data-test='site-header-search-action']");
     public SelenideElement searchInput = $("input[data-test-id='search-input']");
