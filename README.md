@@ -42,4 +42,4 @@ https://papergames.io/en/battleship
 | Guilherme Aleixo (129854) | US3, US4, US5, US6 |
 | Bruno (129856) | US7, US8, US9, US10 |
 | Rafael (129881) | US1, US2, US11, US12 |
-| razoes24 | US13, US14, US15, US16 |
+| Pedro Afonso Razões Silva (131834) | US13, US14, US15, US16 |
