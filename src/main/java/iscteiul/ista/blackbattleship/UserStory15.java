@@ -14,6 +14,7 @@ public class UserStory15 extends BasePage {
     private final By scoreHeader = By.cssSelector("app-ranka-leaderboard th:last-child");
     private final By playerRows = By.xpath("//app-ranka-leaderboard//tr[td]");
 
+    /** @param driver browser usado no teste */
     public UserStory15(WebDriver driver) {
         super(driver);
     }

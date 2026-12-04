@@ -21,6 +21,7 @@ public class UserStory16 extends BasePage {
     private final By password = By.cssSelector("app-sign-up-dialog input[type='password']");
     private final By submit = By.cssSelector("app-sign-up-dialog button[type='submit']");
 
+    /** @param driver browser usado no teste */
     public UserStory16(WebDriver driver) {
         super(driver);
     }

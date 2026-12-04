@@ -9,6 +9,10 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 class UserStory14Test extends BaseTest {
 
+    /**
+     * Confirma que o leaderboard diário tem jogadores e que o contador
+     * do tempo que falta vai avançando.
+     */
     @Test
     void dailyLeaderboardShowsPlayersAndCountdown() {
         UserStory14 page = new UserStory14(driver);

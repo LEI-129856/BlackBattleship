@@ -13,6 +13,7 @@ public class UserStory13 extends BasePage {
     private final By nameInput = By.id("tf-name");
     private final By createButton = By.cssSelector("button.tf__cta-btn");
 
+    /** @param driver browser usado no teste */
     public UserStory13(WebDriver driver) {
         super(driver);
     }

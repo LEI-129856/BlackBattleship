@@ -9,6 +9,9 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 class UserStory16Test extends BaseTest {
 
+    /**
+     * Muda o idioma para português nas definições e confirma que o site passa para /pt-br/.
+     */
     @Test
     void languageCanBeChangedToPortuguese() {
         UserStory16 page = new UserStory16(driver);
@@ -19,6 +22,9 @@ class UserStory16Test extends BaseTest {
         assertTrue(driver.getCurrentUrl().contains("/pt-br/"));
     }
 
+    /**
+     * Abre a janela de login e confirma que, sem email nem password, não se pode submeter.
+     */
     @Test
     void emptyLoginFormCannotBeSubmitted() {
         UserStory16 page = new UserStory16(driver);

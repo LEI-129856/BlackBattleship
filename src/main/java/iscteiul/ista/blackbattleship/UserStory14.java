@@ -18,6 +18,7 @@ public class UserStory14 extends BasePage {
     private final By rows = By.cssSelector("app-tournament-leaderboard tr");
     private final By body = By.tagName("body");
 
+    /** @param driver browser usado no teste */
     public UserStory14(WebDriver driver) {
         super(driver);
     }

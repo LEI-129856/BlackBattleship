@@ -10,6 +10,10 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 class UserStory13Test extends BaseTest {
 
+    /**
+     * Abre o formulário, confirma que sem nome não se pode criar o torneio,
+     * escreve o nome e confirma que o botão "Create and share" fica ativo.
+     */
     @Test
     void tournamentCanBeCreatedAfterGivingItAName() {
         UserStory13 page = new UserStory13(driver);

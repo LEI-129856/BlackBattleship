@@ -9,6 +9,9 @@ import static org.junit.jupiter.api.Assertions.*;
  */
 class UserStory15Test extends BaseTest {
 
+    /**
+     * Confirma o título do ranking, a coluna "Score" e que há jogadores na tabela.
+     */
     @Test
     void generalRankingShowsScoresOfTheLast30Days() {
         UserStory15 page = new UserStory15(driver);
