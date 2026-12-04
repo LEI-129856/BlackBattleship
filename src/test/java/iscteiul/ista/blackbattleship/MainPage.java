@@ -7,8 +7,17 @@ import static com.codeborne.selenide.Selenide.$x;
 
 // page_url = https://www.jetbrains.com/
 public class MainPage {
-    public SelenideElement seeDeveloperToolsButton = $x("//*[@data-test-marker='Developer Tools']");
-    public SelenideElement findYourToolsButton = $x("//*[@data-test='suggestion-action']");
-    public SelenideElement toolsMenu = $x("//div[@data-test='main-menu-item' and @data-test-marker = 'Developer Tools']");
+    // o menu "Developer Tools" passou a chamar-se "Products"
+    public SelenideElement toolsMenu = $x("//div[@data-test='main-menu-item' and @data-test-marker='Products']");
+    public SelenideElement toolsSubmenu = toolsMenu.$("[data-test='main-submenu']");
+    public SelenideElement findYourToolsButton = toolsSubmenu.$("a[data-test='suggestion-action']");
+
     public SelenideElement searchButton = $("[data-test='site-header-search-action']");
+    public SelenideElement searchInput = $("input[data-test-id='search-input']");
+    public SelenideElement fullSearchButton = $("button[data-test='full-search-button']");
+
+    public SelenideElement productsPageTitle = $("h1");
+
+    public SelenideElement denyCookiesButton =
+            $x("//button[contains(@class,'ch2-deny-all-btn') or normalize-space(.)='Deny All']");
 }
