@@ -61,6 +61,57 @@
       ],
       "value": "Play online\\nwith a random player"
     }]
+  }, {
+    "id": "6b3b0f94-b983-438b-85a5-dfe688ade834",
+    "name": "UserStoryTest2",
+    "commands": [{
+      "id": "acc11d80-b18f-45bc-ba35-29596c097d0b",
+      "comment": "Abri a página inicial do Battleship",
+      "command": "open",
+      "target": "https://papergames.io/en/battleship",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0e9114d8-7b3c-46b2-ac4c-d288a729f500",
+      "comment": "Ajustei o tamanho da janela",
+      "command": "setWindowSize",
+      "target": "946x959",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "0a537977-350f-4734-9624-26bb8a68667d",
+      "comment": "Verifiquei a secção das regras do jogo",
+      "command": "assertText",
+      "target": "css=.cms-content > h2:nth-child(2)",
+      "targets": [
+        ["css=.cms-content > h2:nth-child(2)", "css:finder"],
+        ["xpath=//h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Rules of Battleship game online')]", "xpath:innerText"]
+      ],
+      "value": "Rules of Battleship game online"
+    }, {
+      "id": "3939df26-c6a4-4a5a-8859-a1192d0ea148",
+      "comment": "Verifiquei a secção de perguntas frequentes",
+      "command": "assertText",
+      "target": "css=.col-12 > h2",
+      "targets": [
+        ["css=.col-12 > h2", "css:finder"],
+        ["xpath=//section/div/div/div/h2", "xpath:position"],
+        ["xpath=//h2[contains(.,'Frequently asked questions')]", "xpath:innerText"]
+      ],
+      "value": "Frequently asked questions"
+    }, {
+      "id": "fee2d6b9-3651-4ea9-9c2f-12e9793dc1f3",
+      "comment": "Verifiquei a pergunta sobre o número de navios",
+      "command": "assertText",
+      "target": "css=h3:nth-child(5)",
+      "targets": [
+        ["css=h3:nth-child(5)", "css:finder"],
+        ["xpath=//section/div/div/div/h3[2]", "xpath:position"],
+        ["xpath=//h3[contains(.,'How many ships are in Battleship?')]", "xpath:innerText"]
+      ],
+      "value": "How many ships are in Battleship?"
+    }]
   }],
   "suites": [{
     "id": "42f93503-dcde-484d-be5c-25396aa61875",
