@@ -11,6 +11,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import static com.codeborne.selenide.Condition.attribute;
 import static com.codeborne.selenide.Condition.visible;
 import static com.codeborne.selenide.Selenide.*;
+import static com.codeborne.selenide.Selectors.byText;
 
 public class MainPageTest {
     MainPage mainPage = new MainPage();
@@ -30,10 +31,10 @@ public class MainPageTest {
     public void search() {
         mainPage.searchButton.click();
 
-        $("[data-test='search-input']").sendKeys("Selenium");
+        $("[data-test-id='search-input']").sendKeys("Selenium");
         $("button[data-test='full-search-button']").click();
 
-        $("input[data-test='search-input']").shouldHave(attribute("value", "Selenium"));
+        $("input[data-test-id='search-input']").shouldHave(attribute("value", "Selenium"));
     }
 
     @Test
@@ -48,8 +49,7 @@ public class MainPageTest {
         mainPage.seeDeveloperToolsButton.click();
         mainPage.findYourToolsButton.click();
 
-        $("#products-page").shouldBe(visible);
-
+        $(byText("Find the right tool")).shouldBe(visible);
         assertEquals("All Developer Tools and Products by JetBrains", Selenide.title());
     }
 }
