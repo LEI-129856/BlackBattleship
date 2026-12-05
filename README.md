@@ -1,7 +1,7 @@
 # BlackBattleship — Ficha 5 (Engenharia de Software)
 
 ## Vídeo de demonstração
-<!-- link do YouTube aqui no final da ficha -->
+https://youtu.be/SNHS_MJmUX8
 
 ## Membros do grupo
 | Nome | Número | GitHub |
